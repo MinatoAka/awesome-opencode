@@ -4,12 +4,13 @@
 
 > A curated list of awesome plugins and tools for [OpenCode](https://opencode.ai) — built to keep sessions focused, fast, precise, and token-frugal.
 
-Six complementary plugins: one keeps shell output lean, one keeps a local model lean, one builds and proves the UI, one reviews before release, one ships it, and one keeps writing human. Installation, configuration, and full details live in each plugin's own repository — click its name.
+Seven complementary plugins: one keeps shell output lean, one keeps a local model lean, one builds and proves the UI, one reviews before release, one ships it, one remembers across sessions, and one keeps writing human. Installation, configuration, and full details live in each plugin's own repository — click its name.
 
 ## Contents
 
 - [Token & Output Optimization](#token--output-optimization)
 - [Model Runtime](#model-runtime)
+- [Memory & Context](#memory--context)
 - [Coding & UI Build](#coding--ui-build)
 - [Code Review](#code-review)
 - [Release & Deployment](#release--deployment)
@@ -22,6 +23,10 @@ Six complementary plugins: one keeps shell output lean, one keeps a local model 
 ## Model Runtime
 
 - [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) — Forces local Ollama thinking off on every request, guarded by provider scope plus loopback-only hosts.
+
+## Memory & Context
+
+- [memory](https://github.com/MinatoAka/memory) — Selective project memory, session handoffs, compact context packs, context-budget estimates, and pruning — plain-text storage on disk, no database. Tools stay hidden until memory intent is detected.
 
 ## Coding & UI Build
 
