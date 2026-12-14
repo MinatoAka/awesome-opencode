@@ -4,7 +4,7 @@
 
 > A curated list of awesome plugins and tools for [OpenCode](https://opencode.ai) — built to keep sessions focused, fast, precise, and token-frugal.
 
-Enam plugin yang saling melengkapi: satu menjaga shell, satu menjaga model lokal, satu membangun UI, satu mengulas sebelum rilis, satu mengirim rilisnya keluar, dan satu menjaga tulisan tetap terdengar manusiawi. Instalasi, konfigurasi, dan detail tiap plugin ada di repo-nya masing-masing — klik judulnya.
+Six complementary plugins: one keeps shell output lean, one keeps a local model lean, one builds and proves the UI, one reviews before release, one ships it, and one keeps writing human. Installation, configuration, and full details live in each plugin's own repository — click its name.
 
 ## Contents
 
@@ -17,34 +17,34 @@ Enam plugin yang saling melengkapi: satu menjaga shell, satu menjaga model lokal
 
 ## Token & Output Optimization
 
-- [OTF — OpenCode Token Filter](https://github.com/MinatoAka/otf) — Memampatkan output shell sebelum masuk konteks LLM; ringkasan per format, mode aman yang tidak pernah membuang baris error.
+- [OTF — OpenCode Token Filter](https://github.com/MinatoAka/otf) — Compresses shell output before it enters the LLM context; per-format summaries with a safe mode that never discards error lines.
 
 ## Model Runtime
 
-- [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) — Memaksa thinking model Ollama localhost mati di setiap request, dengan penjagaan ganda scope provider + host loopback.
+- [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) — Forces local Ollama thinking off on every request, guarded by provider scope plus loopback-only hosts.
 
 ## Coding & UI Build
 
-- [builder](https://github.com/MinatoAka/builder) — 20 tool untuk UI/painter: tulis file tervalidasi, preview auto-start, screenshot sebagai mata AI, build web/APK, dan audit layout/kontras/keamanan.
+- [builder](https://github.com/MinatoAka/builder) — 20 UI/painter tools: validated writes, auto-start preview, screenshots as the AI's eyes, web/APK builds, and layout/contrast/security audits.
 
 ## Code Review
 
-- [reviewer](https://github.com/MinatoAka/reviewer) — Pemeriksaan sebelum rilis berbasis diff: scope + area risiko, scanner code/security/performance/style, dan laporan gerbang. Tool-nya tersembunyi otomatis di luar mode review.
+- [reviewer](https://github.com/MinatoAka/reviewer) — Pre-release review from the diff: scope + risk areas, code/security/performance/style scanners, and a gated report. Tools stay hidden until review intent is detected.
 
 ## Release & Deployment
 
-- [deployer](https://github.com/MinatoAka/deployer) — Rilis menyusul build: cek kesiapan, bump versi konsisten, paket artefak + SHA256, GitHub release draft yang digate, smoke test, dan rencana rollback.
+- [deployer](https://github.com/MinatoAka/deployer) — Takes a build to a release: readiness checks, consistent version bumps, artifact packaging with SHA256, draft-first gated GitHub releases, smoke tests, and rollback plans.
 
 ## Writing
 
-- [writer](https://github.com/MinatoAka/writer) — Artikel yang tidak terdengar seperti AI slop: brief dengan tesis, bank riset lokal, kerangka dari bahan nyata, serta cek klise, kekonkretan, fakta, dan suara penulis. Nonaktif secara default.
+- [writer](https://github.com/MinatoAka/writer) — Articles that don't read like AI slop: thesis brief, local research bank, outline from real material, and cliché/concreteness/fact/voice checks. Off by default.
 
 ## Contributing
 
-Entri baru harus plugin/tool nyata untuk OpenCode dengan deskripsi singkat dan jujur (termasuk default/gate-nya bila ada). Satu baris per entri, format mengikuti yang sudah ada di atas.
+New entries must be real plugins or tools for OpenCode, with a short honest description (including its default/gate behavior where relevant). One line per entry, following the format above.
 
 ## License
 
 [![License: MIT](https://img.shields.io/github/license/MinatoAka/awesome-opencode)](LICENSE)
 
-Semua plugin yang terdaftar berlisensi MIT di repo-nya masing-masing; list ini berlisensi MIT pula — lihat [LICENSE](LICENSE).
+All listed plugins are MIT-licensed in their own repositories; this list is MIT-licensed too — see [LICENSE](LICENSE).
