@@ -30,7 +30,7 @@ Seven complementary plugins: one keeps shell output lean, one keeps a local mode
 
 ## Coding & UI Build
 
-- [builder](https://github.com/MinatoAka/builder) — 24 UI/painter/TUI tools: validated writes, auto-start preview, screenshots and tmux TUI capture/render/audit (ANSI colors included) as the AI's eyes, web/APK builds, and layout/contrast/security audits.
+- [builder](https://github.com/MinatoAka/builder) — 25 UI/painter/TUI tools: validated writes, auto-start preview, screenshots and tmux TUI capture/render/audit plus ANSI gradient generation (with a Go snippet for Go TUIs) as the AI's eyes, web/APK builds, and layout/contrast/security audits.
 
 ## Code Review
 
