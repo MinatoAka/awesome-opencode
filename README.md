@@ -22,11 +22,11 @@ Seven complementary plugins: one keeps shell output lean, one keeps a local mode
 
 ## Model Runtime
 
-- [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) — Forces local Ollama thinking off on every request, guarded by provider scope plus loopback-only hosts.
+- [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) — Forces local Ollama thinking off on every request (with an optional non-streaming mode for weak devices), guarded by provider scope plus loopback-only hosts.
 
 ## Memory & Context
 
-- [memory](https://github.com/MinatoAka/memory) — Selective project memory, session handoffs, compact context packs, context-budget estimates, and pruning — plain-text storage on disk, no database. Tools stay hidden until memory intent is detected.
+- [memory](https://github.com/MinatoAka/memory) — Selective project memory, session handoffs, compact context packs, context-budget estimates, and pruning, plus session-storage reports/maintenance and compaction-summary pruning — the memory bank itself is plain-text files on disk. Tools stay hidden until memory intent is detected.
 
 ## Coding & UI Build
 
@@ -38,7 +38,7 @@ Seven complementary plugins: one keeps shell output lean, one keeps a local mode
 
 ## Release & Deployment
 
-- [deployer](https://github.com/MinatoAka/deployer) — Takes a build to a release: readiness checks, consistent version bumps, artifact packaging with SHA256, draft-first gated GitHub releases, smoke tests, and rollback plans.
+- [deployer](https://github.com/MinatoAka/deployer) — Takes a build to a release: readiness checks, consistent version bumps, rebuilding/packaging with SHA256, draft-first gated one-shot GitHub releases with CI status/wait gates, smoke tests, rollback plans, and fleet dependency sync.
 
 ## Writing
 
