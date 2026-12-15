@@ -26,15 +26,15 @@ Seven complementary plugins: one keeps shell output lean, one keeps a local mode
 
 ## Memory & Context
 
-- [memory](https://github.com/MinatoAka/memory) — Selective project memory, session handoffs, compact context packs, context-budget estimates, and pruning, plus session-storage reports/maintenance and compaction-summary pruning — the memory bank itself is plain-text files on disk. Tools stay hidden until memory intent is detected.
+- [memory](https://github.com/MinatoAka/memory) — Selective project memory, session handoffs, compact context packs, context-budget estimates, and pruning, plus session-storage reports/maintenance, read-only database inspection, and compaction-summary pruning — the memory bank itself is plain-text files on disk. Tools stay hidden until memory intent is detected.
 
 ## Coding & UI Build
 
-- [builder](https://github.com/MinatoAka/builder) — 28 UI/painter/TUI tools: validated writes, auto-start preview, screenshots (including one-call TUI PNGs) and tmux TUI capture/render/audit plus ANSI gradients, theme contrast audits and sandboxed sessions as the AI's eyes, web/APK builds, and layout/contrast/security audits.
+- [builder](https://github.com/MinatoAka/builder) — 31 UI/painter/TUI tools: validated writes, auto-start preview, screenshots (including one-call TUI PNGs and theme×size×scenario matrices) and tmux TUI capture/render/audit plus ANSI gradients, theme contrast audits and sandboxed sessions as the AI's eyes, web/APK builds, backtest sweeps, benchmark comparison, and layout/contrast/security audits.
 
 ## Code Review
 
-- [reviewer](https://github.com/MinatoAka/reviewer) — Pre-release review from the diff: scope + risk areas, code/security/performance/style scanners, and a gated report. Tools stay hidden until review intent is detected.
+- [reviewer](https://github.com/MinatoAka/reviewer) — Pre-release review from the diff: scope + risk areas, code/security/performance/style scanners, code outline/reference lookup, and a gated report. Tools stay hidden until review intent is detected.
 
 ## Release & Deployment
 
