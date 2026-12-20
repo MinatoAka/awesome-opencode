@@ -1,6 +1,7 @@
 # Awesome OpenCode
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Support via Saweria](https://img.shields.io/badge/Support-Saweria-orange)](https://saweria.co/AKaAturDompet)
 
 > A curated list of awesome plugins and tools for [OpenCode](https://opencode.ai) — built to keep sessions focused, fast, precise, and token-frugal.
 
