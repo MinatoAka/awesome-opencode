@@ -29,4 +29,4 @@ New entries must be real plugins or tools for OpenCode, with a short honest desc
 
 [![License: MIT](https://img.shields.io/github/license/MinatoAka/awesome-opencode)](LICENSE)
 
-All listed plugins are MIT-licensed in their own repositories; this list is MIT-licensed too — see [LICENSE](LICENSE).
+All listed plugins are MIT-licensed in their own repositories, with an additional MITNC (No Claude) license file in each; this list is MIT-licensed too, with its own MITNC file — see [LICENSE](LICENSE) and [LICENSE-MITNC](LICENSE-MITNC).
