@@ -1,29 +1,64 @@
-# Awesome OpenCode
+# Awesome OpenCode — Token-Frugal Plugin Ecosystem
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Support via Saweria](https://img.shields.io/badge/Support-Saweria-orange)](https://saweria.co/AKaAturDompet)
 
-> A curated list of awesome plugins and tools for [OpenCode](https://opencode.ai) — built to keep sessions focused, fast, precise, and token-frugal.
+> A curated list of awesome plugins and tools for [OpenCode](https://opencode.ai) — built to keep sessions focused, fast, precise, secure, and token-frugal.
 
-Seven complementary plugins: one keeps shell output lean, one keeps a local model lean, one builds and proves the UI, one reviews before release, one ships it, one remembers across sessions, and one keeps writing human. Installation, configuration, and full details live in each plugin's own repository — click its name.
+Seven small, local-first plugins cover the work around an OpenCode session: keep tool output lean, keep a local model lean, remember what matters, build and prove the UI, review before release, ship safely, and keep writing human. Heavy tools stay hidden until their intent is detected, so an ordinary coding session pays no schema cost for capabilities it is not using.
 
-Tested with OpenCode v2.6.x.
+**Verified baseline:** OpenCode v2.6.x and plugin SDK 2.6.4. Every plugin below links to its current GitHub Release and CI status; versions are read from each repository's `package.json` and release page, not copied from marketing numbers.
+
+## Start here
+
+1. **OTF** — install first if verbose shell, test, git, build, or CI output is eating your context.
+2. **Memory** — add it when decisions, conventions, and handoffs need to survive across sessions.
+3. **Builder + Reviewer + Deployer** — add the release workflow when validated writes, screenshots/audits, pre-release review, and gated packaging become part of the job.
+4. **Writer** — enable only for article work; it is off by default.
+5. **Ollama NoThink** — optional, only for local Ollama models.
 
 ## Plugins
 
-| Plugin | Category | What it does |
-|---|---|---|
-| [OTF — OpenCode Token Filter](https://github.com/MinatoAka/otf) | Token optimization | Compresses verbose tool output before it enters the LLM context — structure-aware per format (tests, git, builds, Rust, CI), errors preserved, commands never rewritten, session dedupe included. |
-| [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) | Model runtime | Forces Ollama thinking mode off for local models — provider-scoped, loopback-only. Last updated Dec 2026 against SDK 2.5.1; not yet re-verified on OpenCode v2.6.x. |
-| [memory](https://github.com/MinatoAka/memory) | Memory & context | Intent-gated project memory (zero schema cost until detected): selective record/recall, session handoffs, context packs, budget guard, and pruning. Plain-text bank on disk. |
-| [builder](https://github.com/MinatoAka/builder) | Coding & UI/TUI build | Intent-gated builder tools (heavy groups hidden until needed): validated writes, preview/screenshots, tmux TUI capture/audit/matrix, web/APK builds, audits, benchmarks, backtest sweeps, worktrees, and an optimized webfetch. |
-| [reviewer](https://github.com/MinatoAka/reviewer) | Code review | Intent-gated pre-release review + anti-worm repo screening: diff scope, code/security/performance/database/style scanners, gated report, and a no-execution quarantine preflight that blocks planted payloads and self-propagating instructions before adoption. |
-| [deployer](https://github.com/MinatoAka/deployer) | Release & deployment | Intent-gated release pipeline: readiness checks, version bumps, SHA256 packaging, draft-first GitHub releases, smoke tests, rollback plans, fleet sync, and SQLite status/backup. |
-| [writer](https://github.com/MinatoAka/writer) | Writing | Off by default; when enabled, intent-gated article tools: thesis brief, research bank (quotes stay on disk), outline, and cliché/concreteness/fact/voice checks. |
+| Plugin | Category | What it does | Current release |
+|---|---|---|---|
+| [OTF — OpenCode Token Filter](https://github.com/MinatoAka/otf) | Token optimization | Compresses verbose tool output before it enters the LLM context — structure-aware for tests, git, builds, Rust, and CI; errors preserved, commands never rewritten. Per-session counters auto-reset every 24 hours, historical tool results are re-compressed through the context hook, large JSON gets a shape summary instead of misleading head/tail cuts, and full originals stay local behind `[otf-ref:<id>]` pointers retrievable in explicit windows with `otf_fetch`. [![CI](https://github.com/MinatoAka/otf/actions/workflows/ci.yml/badge.svg)](https://github.com/MinatoAka/otf/actions/workflows/ci.yml) | [v0.9.0](https://github.com/MinatoAka/otf/releases/tag/v0.9.0) |
+| [memory](https://github.com/MinatoAka/memory) | Memory & context | Intent-gated project and global memory with zero schema cost until detected: selective record/recall with recency-aware ranking, structured handoffs, compact context packs, a context-budget guard, Markdown mirrors for human inspection, deterministic consolidation proposals, named memory blocks, and pruning. Plain-text JSONL banks on disk; no vector database required. [![CI](https://github.com/MinatoAka/memory/actions/workflows/ci.yml/badge.svg)](https://github.com/MinatoAka/memory/actions/workflows/ci.yml) | [v0.9.0](https://github.com/MinatoAka/memory/releases/tag/v0.9.0) |
+| [builder](https://github.com/MinatoAka/builder) | Coding & UI/TUI build | 37 intent-gated builder tools: validated writes, preview/screenshots, filtered build errors, layout/contrast/accessibility/security audits, runtime web-security checks, web/APK builds, benchmarks and backtest sweeps, structured test runs, worktrees, an optimized HTTP webfetch, a bounded WebSocket probe, and tmux TUI capture/audit/matrix tools. [![CI](https://img.shields.io/github/actions/workflow/status/MinatoAka/builder/ci.yml?branch=main&label=CI)](https://github.com/MinatoAka/builder/actions/workflows/ci.yml) | [v0.25.3](https://github.com/MinatoAka/builder/releases/tag/v0.25.3) |
+| [reviewer](https://github.com/MinatoAka/reviewer) | Code review | Intent-gated pre-release review plus anti-worm repository screening: git scope and risk areas, static code/security/performance/database/style scans, a gated report, manifest checks and separate quality/trust scores, inventory drift detection, LOC statistics, and a no-execution quarantine preflight that blocks planted payloads, unsafe workflows, and self-propagating instructions before adoption. [![CI](https://github.com/MinatoAka/reviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/MinatoAka/reviewer/actions/workflows/ci.yml) | [v0.14.0](https://github.com/MinatoAka/reviewer/releases/tag/v0.14.0) |
+| [deployer](https://github.com/MinatoAka/deployer) | Release & deployment | Intent-gated release pipeline: readiness checks and doctor, consistent version bumps, rebuilt artifact packaging with SHA256, gated draft-first GitHub releases, smoke tests, rollback plans, fleet synchronization, SQLite status/verified backups, in-place log pruning, storage/cache doctor tools, and receipts for executed destructive actions. [![CI](https://github.com/MinatoAka/deployer/actions/workflows/ci.yml/badge.svg)](https://github.com/MinatoAka/deployer/actions/workflows/ci.yml) | [v0.14.0](https://github.com/MinatoAka/deployer/releases/tag/v0.14.0) |
+| [writer](https://github.com/MinatoAka/writer) | Writing | Off by default; when enabled, intent-gated article tools: thesis brief, research bank (quotes stay on disk), outline builder, and deterministic cliché/concreteness/fact/voice checks. [![CI](https://github.com/MinatoAka/writer/actions/workflows/ci.yml/badge.svg)](https://github.com/MinatoAka/writer/actions/workflows/ci.yml) | [v0.2.1](https://github.com/MinatoAka/writer/releases/tag/v0.2.1) |
+| [ollama-nothink](https://github.com/MinatoAka/opencode-ollama-nothink) | Model runtime | Forces Ollama thinking mode off for local models — provider-scoped and loopback-only. **Verified caveat:** last updated Dec 2026 against SDK 2.5.1 and not yet re-verified on OpenCode v2.6.x; treat it as optional/experimental until that recheck lands. [![CI](https://github.com/MinatoAka/opencode-ollama-nothink/actions/workflows/ci.yml/badge.svg)](https://github.com/MinatoAka/opencode-ollama-nothink/actions/workflows/ci.yml) | No GitHub Release yet |
+
+## How the pieces fit together
+
+```text
+shell/test/git/build output
+          │
+          ▼
+        [OTF] ──compressed output + [otf-ref]──► model context
+          │
+          └─ explicit otf_fetch windows only when needed
+
+decisions & handoffs ──► [memory] ──► selective recall / blocks
+UI/TUI work ───────────► [builder] ─► preview, audits, tests, builds
+risk before adoption ──► [reviewer] ─► quarantine preflight, scans, gates
+release ───────────────► [deployer] ─► checks, package, draft release
+prose ─────────────────► [writer] ───► brief, research bank, style checks
+local Ollama ──────────► [ollama-nothink] ─► thinking mode off (experimental)
+```
+
+The ecosystem is intentionally loose-coupled: there is no central orchestrator and no telemetry. Each plugin can be installed on its own from its repository; the shared pattern is local files, deterministic native fallbacks, explicit gates, and small structured JSON results instead of raw logs.
+
+## Verification notes
+
+- OTF, Memory, and Builder are used together in the maintainer's live OpenCode setup.
+- The five current plugin releases above were published from clean, pushed `main` commits whose latest CI runs completed successfully.
+- `ollama-nothink` is deliberately called out as not yet re-verified on OpenCode v2.6.x rather than silently presented as equally current.
+- Token savings are intentionally not reduced to one universal percentage: OTF's footer shows the actual compressed byte/token estimates for the session, and each plugin's own documentation records its test evidence and limits.
 
 ## Contributing
 
-New entries must be real plugins or tools for OpenCode, with a short honest description (including its default/gate behavior where relevant). One table row per entry, following the format above.
+New entries must be real plugins or tools for OpenCode, with a short honest description (including its default/gate behavior where relevant). One table row per entry, following the format above. Please include the plugin's current release, CI status, and any important compatibility caveat.
 
 ## License
 
