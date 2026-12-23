@@ -52,7 +52,7 @@ The ecosystem is intentionally loose-coupled: there is no central orchestrator a
 ## Verification notes
 
 - OTF, Memory, and Builder are used together in the maintainer's live OpenCode setup.
-- The five current plugin releases above were published from clean, pushed `main` commits whose latest CI runs completed successfully.
+- The six current plugin releases above were published from clean, pushed `main` commits whose latest CI runs completed successfully.
 - `ollama-nothink` is deliberately called out as not yet re-verified on OpenCode v2.6.x rather than silently presented as equally current.
 - Token savings are intentionally not reduced to one universal percentage: OTF's footer shows the actual compressed byte/token estimates for the session, and each plugin's own documentation records its test evidence and limits.
 
